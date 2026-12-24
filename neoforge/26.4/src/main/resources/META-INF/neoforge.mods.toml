@@ -18,7 +18,7 @@ side="BOTH"
 [[dependencies.lazoboombox]]
 modId="minecraft"
 type="required"
-versionRange="[26.4,26.4.1)"
+versionRange="[26.4,26.4.1]"
 ordering="NONE"
 side="BOTH"
 [[dependencies.lazoboombox]]

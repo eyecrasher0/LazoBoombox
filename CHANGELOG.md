@@ -1,5 +1,15 @@
 # LazoBoombox Changelog
 
+## [0.1.6] - 2026-12-24
+
+### Added
+
+- Minecraft 26.4.1 support on Fabric and NeoForge. The same JAR works on 26.4 and 26.4.1. Minecraft 26.4.1 requires LazoDiscs 1.0.10 or newer.
+
+Plasmo Voice 2.2.1 crashes the server on NeoForge 26.4.1.4-beta and 26.4.1.5-beta when a player joins. Use NeoForge 26.4.1.3-beta until Plasmo Voice is updated.
+
+This release has builds for Minecraft 26.4 and 26.4.1 only. Version 0.1.5 remains current for Minecraft 26.3, and 0.1.4 for older versions.
+
 ## [0.1.5] - 2026-12-24
 
 ### Added

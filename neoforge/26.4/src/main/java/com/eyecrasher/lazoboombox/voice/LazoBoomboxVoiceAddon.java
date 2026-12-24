@@ -13,7 +13,7 @@ import java.io.InputStream;
 @Addon(
         id = "lazoboombox",
         name = "LazoBoombox",
-        version = "0.1.5+26.4",
+        version = "0.1.6+26.4",
         authors = {"EyeCrasher"})
 public final class LazoBoomboxVoiceAddon implements AddonInitializer {
     @InjectPlasmoVoice private PlasmoVoiceServer voiceServer;
