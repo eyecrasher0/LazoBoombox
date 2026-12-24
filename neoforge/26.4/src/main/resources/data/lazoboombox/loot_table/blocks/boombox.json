@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:block",
+  "pools": [{ "bonus_rolls": 0.0, "condition": { "type": "minecraft:survives_explosion" }, "entries": [{
+    "type": "minecraft:item", "name": "lazoboombox:boombox",
+    "modifier": {
+      "type": "minecraft:copy_custom_data",
+      "source": "block_entity",
+      "ops": [
+        { "source": "disc", "target": "lazoboombox_boombox.disc", "op": "replace" },
+        { "source": "owner", "target": "lazoboombox_boombox.owner", "op": "replace" },
+        { "source": "color", "target": "lazoboombox_boombox.color", "op": "replace" }
+      ]
+    }
+  }], "rolls": 1.0 }],
+  "random_sequence": "lazoboombox:blocks/boombox"
+}

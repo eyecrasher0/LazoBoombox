@@ -1,5 +1,17 @@
 # LazoBoombox Changelog
 
+## [0.1.5] - 2026-12-24
+
+### Added
+
+- Minecraft 26.4 builds for Fabric and NeoForge. They require LazoDiscs 1.0.9 or newer and Plasmo Voice 2.2.0 or newer. The NeoForge build requires NeoForge 26.4.0.34-beta or newer.
+
+### Fixed
+
+- On Minecraft 26.3, breaking a placed Boombox no longer deletes its disc, color and owner. The loot table now uses the current Minecraft format. The 26.4 builds include the same fix.
+
+This release has builds for Minecraft 26.3 and 26.4 only. Version 0.1.4 remains current for older Minecraft versions.
+
 ## [0.1.4] - 2026-10-14
 
 ### Fixed
